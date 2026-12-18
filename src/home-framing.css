@@ -128,3 +128,81 @@
     grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.25fr);
   }
 }
+
+.project-card {
+  display: flex;
+  align-items: flex-end;
+  padding: 120px clamp(18px, 2vw, 25px) 24px;
+}
+
+.project-card .project-info {
+  position: relative;
+  inset: auto !important;
+  width: 100%;
+}
+
+.project-card .project-glow {
+  background: linear-gradient(transparent, #05081acc 40%, #05081af7);
+  pointer-events: none;
+}
+
+.project-info details, .project-info a {
+  margin-top: 14px;
+  color: #dce5ff;
+  font-size: 13px;
+}
+
+.project-info summary {
+  cursor: pointer;
+  padding-block: 6px;
+}
+
+.project-info a {
+  float: none;
+  display: inline-block;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.project-info span {
+  max-width: 52ch;
+  font-size: 14px;
+}
+
+.skill-list em {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #bec9e5;
+}
+
+.contact-page .email-link {
+  font-size: clamp(1.15rem, 5vw, 4rem);
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.contact-page > :not(.orb) {
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 2px 12px #030510;
+}
+
+.contact-page .orb {
+  opacity: .35;
+  pointer-events: none;
+}
+
+.contact-page h1 {
+  font-size: clamp(3rem, 17vw, 8rem) !important;
+  line-height: .96 !important;
+  margin: 18px 0;
+}
+
+.contact-page > p:not(.kicker) {
+  color: #e2e7fb;
+}
+
+.contact-page .socials a {
+  display: inline-block;
+  padding: 12px;
+}

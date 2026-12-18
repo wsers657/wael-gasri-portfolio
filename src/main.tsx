@@ -162,6 +162,11 @@ function Button({ to, children, dark = false }: { to: string; children: React.Re
 function Layout({ children }: { children: React.ReactNode }) {
   const { copy, profile } = usePortfolio()
   const { pathname } = useLocation()
+  const titles = ['/', '/projets', '/profil', '/parcours', '/contact']
+  const pageTitle = [...copy.navigation, copy.contactLink][titles.indexOf(pathname)]
+  useEffect(() => {
+    document.title = (pageTitle || copy.navigation[0]) + ' | Wael Gasri'
+  }, [pageTitle, copy])
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
   }, [pathname])
@@ -173,7 +178,7 @@ function Layout({ children }: { children: React.ReactNode }) {
       <main key={pathname} className="page">{children}</main>
       <footer>
         <span>© {new Date().getFullYear()} {profile.name}</span>
-        <span>{copy.footer}</span>
+        <Link to="/contact">{copy.footer} ↗</Link>
         <a href={`mailto:${profile.email}`}>{profile.email}</a>
       </footer>
     </>
@@ -264,6 +269,10 @@ function Projects() {
               <p>{project.year} — {project.category}</p>
               <h2>{project.title}</h2>
               <span>{project.description}</span>
+              <details>
+                <summary>{labels.details}</summary>
+                <span>{project.detail}</span>
+              </details>
               {project.url && <a href={project.url}>{labels.caseStudy} <b>↗</b></a>}
             </div>
           </article>
@@ -305,7 +314,7 @@ function Profile() {
           <h2>{profile.philosophy}</h2>
           <div className="skill-list">
             {skills.map((skill, index) => (
-              <div key={skill.name}><span>0{index + 1}</span><strong>{skill.name}</strong><em>{skill.level}</em><i><b style={{ width: `${skill.score}%` }} /></i></div>
+              <div key={skill.name}><span>0{index + 1}</span><strong>{skill.name}</strong><em>{skill.level}</em></div>
             ))}
           </div>
         </div>
@@ -500,6 +509,7 @@ function App() {
             <Route path="/profil" element={<Profile />} />
             <Route path="/parcours" element={<Journey />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="*" element={<Home />} />
           </Routes>
         </Layout>
       </HashRouter>

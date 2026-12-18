@@ -6,43 +6,48 @@ export const profile = {
   name: 'Wael Gasri',
   location: 'PARIS, FRANCE',
   email: 'gasriwael@gmail.com',
-  roles: ['a Business, Data & AI student', 'an AI agent builder', 'interested in consulting and finance', 'learning to build a business'],
+  roles: ['a student at Albert School', 'the sports association treasurer', 'interested in entrepreneurship'],
   introPrefix: 'I’m',
-  shortBio: 'I’m a first-year Business, Data & AI student. I build tools that make ideas, videos and data easier to use. I’m looking for an internship of at least six weeks, starting in early June 2027.',
-  longBio: 'I study business, data and AI, and I like turning open-ended ideas into practical tools. I learn by building: AI agents on a VPS, automation workflows, Dataiku projects, web prototypes and systems to organise my coursework. I enjoy understanding how the pieces fit together and building something others can use.',
-  philosophy: 'Understand the problem, build a prototype, learn from feedback and deliver something people can use.',
-  highlights: ['Business, Data & AI', 'Albert School × Mines Paris – PSL', 'Sports Association Treasurer', 'Available for an internship from June 2027'],
+  shortBio: 'I’m in my first year of the joint Business, Data & AI bachelor’s programme at Albert School and Mines Paris – PSL. I explore video search and automation, and I’m looking for an internship of at least six weeks from June 2027.',
+  longBio: 'How do you find one quote in hours of footage? That question connects two of my team projects. For Synchrone, we worked with recorded training sessions. At Hack the Feed, we linked emerging news stories to the videos and quotes behind them.',
+  philosophy: 'I start with a question and look for a way to check the answer.',
+  highlights: ['French · native', 'English · language of instruction', 'Excel · data analysis', 'Obsidian · study notes'],
   socials: { LinkedIn: 'https://www.linkedin.com/in/wael-gasri/' },
 }
 
 export const projects = [
   {
-    title: 'Hermes', year: '2026 · ONGOING', category: 'AI AGENTS & AUTOMATION',
-    description: 'A personal assistant hosted on an Ubuntu VPS and accessible through Telegram, with separate profiles for coursework, projects and personal organisation.',
-    image: '/media/project-hermes-v1.webp', url: '',
+    title: 'BRUT en dance', year: 'NOV 2026', category: 'HACK THE FEED · ALBERT SCHOOL',
+    description: 'I helped a team of four prototype a newsroom tool that spots emerging topics across TikTok, Instagram and YouTube.',
+    detail: 'We used Lovable and Oriane’s video search to group different viewpoints by topic. Journalists can trace quotes back to the original clips and compare them with press coverage.',
+    image: '/media/digital-earth-network-small.webp', url: 'https://brut-en-dance.lovable.app/',
   },
   {
-    title: 'Knowledge Base', year: '2026', category: 'ACADEMIC PROJECT · SYNCHRONE',
-    description: 'A team project to make videos and training recordings searchable using transcripts, metadata and traceable sources. I helped prepare the Dataiku integration in Python.',
-    image: '/media/project-knowledge-base-v1.webp', url: '',
+    title: 'Synchrone', year: 'OCT 2026', category: 'BUSINESS DEEP DIVE · 2ND OF 34',
+    description: 'Over three weeks, our team designed a way to find specific passages in recorded training sessions. We placed second out of 34 teams.',
+    detail: 'I helped prepare the Dataiku integration using a Python library. Two output datasets connected the metadata for each video with segments of its transcript.',
+    image: '/media/project-knowledge-base-v1.webp',
   },
   {
-    title: 'CryptoBot', year: '2026 · EXPERIMENTAL', category: 'DATA & SIMULATION',
-    description: 'A simulation environment for collecting data, testing strategies, tracking their metrics and interpreting the reports the system produces.',
-    image: '/media/project-cryptobot-v1.webp', url: '',
+    title: 'Hermes', year: '2026', category: 'PERSONAL PROJECT · AI AGENTS',
+    description: 'I set up assistants on an Ubuntu server with separate profiles for coursework and personal projects. I access them through Telegram.',
+    detail: 'With support from AI tools, I test routines for preparing research, managing my calendar and organising notes in Obsidian.',
+    image: '/media/project-hermes-v1.webp',
   },
   {
-    title: 'Learning System', year: '2026 · ONGOING', category: 'ORGANISATION & PRODUCTIVITY',
-    description: 'A personal system for turning course materials into organised notes, practice exercises and focused review questions.',
-    image: '/media/project-learning-system-v1.webp', url: '',
+    title: 'Studying with Obsidian', year: '2026', category: 'PERSONAL PROJECT · STUDY TOOLS',
+    description: 'I keep lecture materials, revision notes and practice exercises together in Obsidian so I can review them by topic.',
+    detail: 'I write questions for each concept. When I get stuck, I can go back to the relevant passage in the course material and practise it again.',
+    image: '/media/project-learning-system-v1.webp',
   },
 ]
 
 export const skills = [
-  { name: 'AI Agents & Automation', level: 'Developing', score: 74 },
-  { name: 'Data & Analysis', level: 'Excel, Dataiku, Python', score: 69 },
-  { name: 'Web Prototyping', level: 'React, Vite, FastAPI', score: 67 },
-  { name: 'Infrastructure & Tools', level: 'VPS, Git, organisation', score: 63 },
+  { name: 'Excel', level: 'Coursework · INDEX, MATCH, COUNTIFS' },
+  { name: 'Python and Dataiku', level: 'Beginner · Synchrone project' },
+  { name: 'HTML and CSS', level: 'Basic · personal projects' },
+  { name: 'Prototyping', level: 'Lovable and Shopify' },
+  { name: 'Project tools', level: 'Git, GitHub and Obsidian' },
 ]
 
 export const ambitions = {
@@ -59,6 +64,12 @@ export const journey = [
     tags: ['Business', 'Data', 'AI', 'Finance'],
   },
   {
+    period: 'NOV 2026', type: 'HACKATHON', title: 'BRUT en dance',
+    organization: 'Hack the Feed · Albert School and Oriane',
+    description: 'Our team of four built a newsroom prototype in five hours. I contributed to prototyping with Lovable and exploring video search with Oriane.',
+    tags: ['Video search', 'Prototyping', 'Teamwork'],
+  },
+  {
     period: 'SEPT 2026–PRESENT', type: 'PERSONAL PROJECT', title: 'AI Agents & Workflows',
     organization: 'Independent project',
     description: 'Exploring AI agents, OpenClaw and automation workflows. I set up Hermes on an Ubuntu VPS with Telegram access and separate profiles.',
@@ -71,7 +82,7 @@ export const journey = [
     tags: ['Obsidian', 'Organisation', 'Learning'],
   },
   {
-    period: 'SEPT 2026', type: 'ACADEMIC PROJECT', title: 'Video Knowledge Base',
+    period: 'OCT 2026', type: 'ACADEMIC PROJECT', title: 'Video Knowledge Base',
     organization: 'Albert School × Synchrone',
     description: 'Contributed to a team project that makes videos and training recordings searchable. I helped prepare the Dataiku integration with Python, video metadata and transcript segments.',
     tags: ['Dataiku', 'Python', 'Knowledge Management'],
