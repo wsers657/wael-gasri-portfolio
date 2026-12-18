@@ -305,7 +305,7 @@ function Profile() {
         </div>
       </section>
       <section className="profile-layout">
-        <img className="profile-skyline" src="/media/paris-night.jpg" alt="" width="720" height="900" loading="lazy" decoding="async" />
+        <div className="portrait"><div /><span>{profile.initials}</span></div>
         <div className="profile-copy">
           <p className="kicker">{labels.approach}</p>
           <div className="profile-highlights">

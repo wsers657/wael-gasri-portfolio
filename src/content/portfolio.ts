@@ -101,7 +101,7 @@ export const journey = [
   },
   {
     period: '2026', type: 'QUALIFICATION', title: 'French Baccalaureate with Highest Honours',
-    organization: 'Lycée Auguste Renoir, Alpes-Maritimes',
+    organization: 'Alpes-Maritimes, France',
     description: 'Specialised in mathematics and physics–chemistry, with additional coursework in advanced and preparatory mathematics.',
     tags: ['Mathematics', 'Physics–Chemistry', 'Analytical Thinking'],
   },

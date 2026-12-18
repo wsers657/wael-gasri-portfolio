@@ -68,7 +68,7 @@ a:focus-visible{outline:2px solid #ccefff;outline-offset:4px;border-radius:8px}
   .profile-overview{padding-bottom:58px!important}
   .profile-overview>div,.profile-layout{grid-template-columns:1fr!important}
   .profile-overview article:last-child{grid-column:auto!important}
-  .profile-skyline{width:min(100%,320px);justify-self:center}
+  .portrait{width:min(100%,320px);justify-self:center}
   .profile-copy h2,.ambition h2{margin-bottom:30px!important}
   .timeline article{grid-template-columns:1fr 32px!important;padding:25px 0!important}
   .timeline article>div{grid-column:1/-1!important}
