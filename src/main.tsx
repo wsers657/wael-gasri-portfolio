@@ -305,7 +305,7 @@ function Profile() {
         </div>
       </section>
       <section className="profile-layout">
-        <div className="portrait"><div /><span>{profile.initials}</span></div>
+        <div className="portrait" aria-hidden="true"><div /></div>
         <div className="profile-copy">
           <p className="kicker">{labels.approach}</p>
           <div className="profile-highlights">
