@@ -263,7 +263,7 @@ function Projects() {
       <section className="project-grid" aria-label={copy.navigation[1]}>
         {projects.map((project, index) => (
           <article className={`project-card p${index}`} key={project.title}>
-            <img src={project.image} loading="lazy" decoding="async" alt="" />
+            {project.image ? <img src={project.image} loading="lazy" decoding="async" alt="" /> : <div className="project-art" aria-hidden="true" />}
             <div className="project-glow" />
             <div className="project-info">
               <p>{project.year} — {project.category}</p>
